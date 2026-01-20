@@ -1,0 +1,13 @@
+# ESP-IDF
+build/
+sdkconfig.old
+
+# VS Code
+.vscode/
+
+# Container artifacts
+*.tar
+*.img
+
+# OS
+.DS_Store
